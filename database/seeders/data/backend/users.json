@@ -17,21 +17,21 @@
     "users": [
       {
         "username": "admin",
-        "email": "admin@pointerasia.com",
+        "email": "admin@vimean.com.kh",
         "phone": "+85516467236",
         "gender": "male",
         "address": "The Point Mall, Mao Tse Toung Blvd, Phnom Penh",
         "translations": [
           {
             "locale": "en",
-            "first_name": "Pointer",
+            "first_name": "Vimean",
             "last_name": "Admin",
             "address": "Office U7, The Point Community Mall, Phnom Penh"
           },
           {
             "locale": "km",
             "first_name": "អ្នកគ្រប់គ្រង",
-            "last_name": "ភ័ញធ័រ",
+            "last_name": "វិមាន",
             "address": "អគារ ដឹ ភ័ញ ខមម្ញូនីធី ម៉ល ភ្នំពេញ"
           }
         ]
@@ -56,7 +56,7 @@
     "users": [
       {
         "username": "manager",
-        "email": "manager@pointerasia.com",
+        "email": "manager@vimean.com.kh",
         "phone": "+85512345678",
         "gender": "male",
         "address": "Phnom Penh, Cambodia",
@@ -95,7 +95,7 @@
     "users": [
       {
         "username": "frontdesk",
-        "email": "agent@pointerasia.com",
+        "email": "agent@vimean.com.kh",
         "phone": "+85523456789",
         "gender": "female",
         "address": "Phnom Penh, Cambodia",
@@ -329,7 +329,7 @@
     "users": [
       {
         "username": "accounting",
-        "email": "accountant@pointerasia.com",
+        "email": "accountant@vimean.com.kh",
         "phone": "+85589012345",
         "gender": "female",
         "address": "Phnom Penh, Cambodia",

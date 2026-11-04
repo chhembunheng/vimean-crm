@@ -25,7 +25,7 @@ class RealEstateDemoSeeder extends Seeder
                 'first_name' => 'Bunheng',
                 'last_name' => 'Chhem',
                 'full_name' => 'Bunheng Chhem',
-                'email' => 'bunheng@pointerasia.com',
+                'email' => 'bunheng@vimean.com.kh',
                 'phone' => '+855 12 889 901',
                 'national_id' => '010293847',
                 'guest_type' => 'national',
@@ -89,7 +89,7 @@ class RealEstateDemoSeeder extends Seeder
                 'address' => 'Grand Star Platinum, National Road 1, Chbar Ampov',
                 'city' => 'Phnom Penh',
                 'state' => 'Chbar Ampov',
-                'notes' => 'Landlord consigning 5 units under Pointer Property Exclusive Management.',
+                'notes' => 'Landlord consigning 5 units under Vimean Exclusive Property Management.',
                 'total_visits' => 8,
                 'last_visit_at' => now()->subHours(12),
             ],
@@ -143,7 +143,7 @@ class RealEstateDemoSeeder extends Seeder
         $now = Carbon::now();
         $agreements = [
             [
-                'booking_number' => 'PTR-LE-2026-001',
+                'booking_number' => 'VMN-LE-2026-001',
                 'unit_code' => 'UV-1205',
                 'guest_email' => 'sreymom.keo@gmail.com',
                 'monthly_rent' => 550.00,
@@ -154,7 +154,7 @@ class RealEstateDemoSeeder extends Seeder
                 'notes' => '1-Year Residential Tenancy Lease Agreement at Urban Village Tower B.',
             ],
             [
-                'booking_number' => 'PTR-LE-2026-002',
+                'booking_number' => 'VMN-LE-2026-002',
                 'unit_code' => 'BKK-14B',
                 'guest_email' => 'david.wilson@diplomatic.org',
                 'monthly_rent' => 900.00,
@@ -165,7 +165,7 @@ class RealEstateDemoSeeder extends Seeder
                 'notes' => 'Diplomatic residential lease at BKK1 Premier Residence.',
             ],
             [
-                'booking_number' => 'PTR-LE-2026-003',
+                'booking_number' => 'VMN-LE-2026-003',
                 'unit_code' => 'BKK-22P',
                 'guest_email' => 'michael.zhang@asia-capital.hk',
                 'monthly_rent' => 2500.00,
@@ -176,9 +176,9 @@ class RealEstateDemoSeeder extends Seeder
                 'notes' => 'Grade A Commercial Office Lease for Regional Investment Firm.',
             ],
             [
-                'booking_number' => 'PTR-LE-2026-004',
+                'booking_number' => 'VMN-LE-2026-004',
                 'unit_code' => 'PH-TV-18',
-                'guest_email' => 'bunheng@pointerasia.com',
+                'guest_email' => 'bunheng@vimean.com.kh',
                 'monthly_rent' => 1800.00,
                 'months' => 12,
                 'start_date' => $now->copy()->subMonth()->startOfMonth(),
@@ -187,7 +187,7 @@ class RealEstateDemoSeeder extends Seeder
                 'notes' => 'Twin Villa Tenancy at Borey Peng Huoth Grand Star Platinum.',
             ],
             [
-                'booking_number' => 'PTR-LE-2026-005',
+                'booking_number' => 'VMN-LE-2026-005',
                 'unit_code' => 'CM-SH-12',
                 'guest_email' => 'mengly.sarin@sarinholdings.com.kh',
                 'monthly_rent' => 1400.00,
@@ -198,7 +198,7 @@ class RealEstateDemoSeeder extends Seeder
                 'notes' => 'Commercial retail branch lease at Chip Mong Landmark 271.',
             ],
             [
-                'booking_number' => 'PTR-LE-2026-006',
+                'booking_number' => 'VMN-LE-2026-006',
                 'unit_code' => 'SR-VIL-03',
                 'guest_email' => 'david.wilson@diplomatic.org',
                 'monthly_rent' => 1200.00,
@@ -209,7 +209,7 @@ class RealEstateDemoSeeder extends Seeder
                 'notes' => 'Heritage residential villa lease in Siem Reap.',
             ],
             [
-                'booking_number' => 'PTR-BK-2026-007',
+                'booking_number' => 'VMN-BK-2026-007',
                 'unit_code' => 'UV-2104',
                 'guest_email' => 'sophea.chan@fintech.com.kh',
                 'monthly_rent' => 900.00,
@@ -269,7 +269,7 @@ class RealEstateDemoSeeder extends Seeder
             );
 
             // 3. Create Invoices and Historical Payments
-            $invoiceNumber = 'INV-' . str_replace(['PTR-', 'LE-', 'BK-'], '', $ag['booking_number']);
+            $invoiceNumber = 'INV-' . str_replace(['VMN-', 'LE-', 'BK-'], '', $ag['booking_number']);
             $invoice = Invoice::updateOrCreate(
                 ['invoice_number' => $invoiceNumber],
                 [

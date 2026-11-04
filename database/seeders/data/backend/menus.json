@@ -1606,12 +1606,12 @@
         "translations": [
           {
             "locale": "en",
-            "name": "Pointer Asia Profile & Settings",
-            "description": "Pointer Property corporate branding, contact info, and watermark"
+            "name": "Vimean Profile & Settings",
+            "description": "Vimean Property corporate branding, contact info, and watermark"
           },
           {
             "locale": "km",
-            "name": "ព័ត៌មានក្រុមហ៊ុន Pointer Asia",
+            "name": "ព័ត៌មានក្រុមហ៊ុន Vimean",
             "description": "ម៉ាកយីហោក្រុមហ៊ុន ព័ត៌មានទំនាក់ទំនង និងការកំណត់ទូទៅ"
           }
         ],

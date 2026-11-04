@@ -76,8 +76,8 @@ return [
     // Notes
     'update_notes' => 'ធ្វើបច្ចុប្បន្នភាពកំណត់ចំណាំ',
     'internal_notes' => 'កំណត់ចំណាំផ្ទៃក្នុងរបស់ភ្នាក់ងារ',
-    'internal_notes_placeholder' => 'កំណត់ចំណាំសម្រាប់ភ្នាក់ងារ Pointer Asia ប៉ុណ្ណោះ',
-    'internal_notes_help' => 'កំណត់ចំណាំទាំងនេះអាចមើលឃើញដោយបុគ្គលិក Pointer Asia ប៉ុណ្ណោះ',
+    'internal_notes_placeholder' => 'កំណត់ចំណាំសម្រាប់ភ្នាក់ងារ វិមាន (Vimean) ប៉ុណ្ណោះ',
+    'internal_notes_help' => 'កំណត់ចំណាំទាំងនេះអាចមើលឃើញដោយបុគ្គលិក វិមាន (Vimean) ប៉ុណ្ណោះ',
     'notes_placeholder' => 'តម្រូវការទំហំផ្ទះ ទីតាំង និងកម្រិតថវិកា',
     'notes_help' => 'កំណត់ចំណាំទាក់ទងនឹងតម្រូវការបុរី ខុនដូ ឬដីធ្លី',
 

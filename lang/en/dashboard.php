@@ -3,7 +3,7 @@
 return [
 
     // Welcome Section
-    'welcome_message' => 'Welcome to Pointer Asia CRM',
+    'welcome_message' => 'Welcome to Vimean Real Estate CRM',
     'welcome_description' => 'Real-time property inventory, tenant occupancy, lead conversion, and lease financial trajectories.',
     'live_hotel_operations' => 'Real Estate Agency & Property Management Intelligence',
     'good_morning' => 'Good morning',

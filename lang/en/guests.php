@@ -77,7 +77,7 @@ return [
     'update_notes' => 'Update Preferences',
     'internal_notes' => 'Internal Agent Notes',
     'internal_notes_placeholder' => 'Internal notes for sales agents & property managers',
-    'internal_notes_help' => 'These notes are visible to Pointer Asia agents only',
+    'internal_notes_help' => 'These notes are visible to Vimean agents only',
     'notes_placeholder' => 'Client property budget and requirement notes',
     'notes_help' => 'Notes regarding budget, preferred borey or condo zones',
 

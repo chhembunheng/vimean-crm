@@ -10,7 +10,7 @@
                     <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
                         <span class="pulse-badge">
                             <span class="pulse-dot"></span>
-                            {{ __('POINTER CRM ACTIVE') }}
+                            {{ __('VIMEAN OS ACTIVE') }}
                         </span>
                         <span class="text-white-50 small">•</span>
                         <span class="hero-live-clock" id="live-time-display">
@@ -27,7 +27,7 @@
                     @endphp
 
                     <h2 class="text-white fw-bold mb-1 fs-3">
-                        {{ $greeting }}, {{ Auth::user()?->name ?? 'Pointer Property Executive' }}
+                        {{ $greeting }}, {{ Auth::user()?->name ?? 'Vimean Executive' }}
                     </h2>
                     <p class="hero-subtitle mb-0 small">
                         {{ __('Real Estate Agency & Property Intelligence — Real-time property inventory, tenant occupancy, lead conversion, and lease financial trajectories.') }}
