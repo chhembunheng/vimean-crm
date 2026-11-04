@@ -10,7 +10,7 @@
                     <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
                         <span class="pulse-badge">
                             <span class="pulse-dot"></span>
-                            {{ __('PMS CORE ACTIVE') }}
+                            {{ __('POINTER CRM ACTIVE') }}
                         </span>
                         <span class="text-white-50 small">•</span>
                         <span class="hero-live-clock" id="live-time-display">
@@ -27,10 +27,10 @@
                     @endphp
 
                     <h2 class="text-white fw-bold mb-1 fs-3">
-                        {{ $greeting }}, {{ Auth::user()?->name ?? 'Hotel Executive' }}
+                        {{ $greeting }}, {{ Auth::user()?->name ?? 'Pointer Property Executive' }}
                     </h2>
                     <p class="hero-subtitle mb-0 small">
-                        {{ __('Hotel Operations & Analytical Intelligence — Real-time telemetry, room inventory status, guest traffic flow, and financial trajectories.') }}
+                        {{ __('Real Estate Agency & Property Intelligence — Real-time property inventory, tenant occupancy, lead conversion, and lease financial trajectories.') }}
                     </p>
                 </div>
 
@@ -59,14 +59,14 @@
                     <div class="d-flex justify-content-between align-items-start mb-2">
                         <div class="kpi-label">{{ __('dashboard.occupancy_rate') }}</div>
                         <div class="kpi-icon-badge kpi-icon-blue">
-                            <i class="fa-solid fa-bed"></i>
+                            <i class="fa-solid fa-building"></i>
                         </div>
                     </div>
 
                     <div class="d-flex align-items-baseline gap-2 mb-2">
                         <h3 class="kpi-value mb-0">{{ $occupancyRate }}<span class="fs-6 fw-semibold text-muted">%</span></h3>
                         <span class="badge bg-emerald-subtle text-emerald border border-emerald-subtle rounded-pill px-2 py-0.5" style="font-size: 0.72rem;">
-                            {{ $availableRooms }} {{ __('Free') }}
+                            {{ $availableRooms }} {{ __('Available') }}
                         </span>
                     </div>
 
@@ -82,7 +82,7 @@
             </div>
         </div>
 
-        <!-- KPI 2: Today's Guest Flow -->
+        <!-- KPI 2: Today's Tenancy Flow -->
         <div class="col-xl-3 col-sm-6">
             <div class="kpi-card card border-0 shadow-sm h-100">
                 <div class="card-body p-3.5">
@@ -109,9 +109,9 @@
                     </div>
 
                     <div class="d-flex justify-content-between kpi-subtext">
-                        <span><span class="dot-indicator bg-emerald"></span> {{ $todayCheckIns }} {{ __('Arrivals') }}</span>
-                        <span><span class="dot-indicator bg-warning"></span> {{ $todayCheckOuts }} {{ __('Departures') }}</span>
-                        <span class="fw-semibold text-dark">{{ $activeGuests }} {{ __('In-House') }}</span>
+                        <span><span class="dot-indicator bg-emerald"></span> {{ $todayCheckIns }} {{ __('Move-Ins') }}</span>
+                        <span><span class="dot-indicator bg-warning"></span> {{ $todayCheckOuts }} {{ __('Move-Outs') }}</span>
+                        <span class="fw-semibold text-dark">{{ $activeGuests }} {{ __('Active Tenants') }}</span>
                     </div>
                 </div>
             </div>
@@ -142,7 +142,7 @@
 
                     <div class="d-flex justify-content-between kpi-subtext">
                         <span>{{ __('dashboard.cashflow_today') }}</span>
-                        <span class="fw-medium text-success">{{ __('Direct Cash/Card') }}</span>
+                        <span class="fw-medium text-success">{{ __('Direct Cash/KHQR') }}</span>
                     </div>
                 </div>
             </div>
@@ -153,7 +153,7 @@
             <div class="kpi-card card border-0 shadow-sm h-100">
                 <div class="card-body p-3.5">
                     <div class="d-flex justify-content-between align-items-start mb-2">
-                        <div class="kpi-label">{{ __('Monthly Gross & ADR') }}</div>
+                        <div class="kpi-label">{{ __('Monthly Rental Gross') }}</div>
                         <div class="kpi-icon-badge kpi-icon-purple">
                             <i class="fa-solid fa-chart-line"></i>
                         </div>
@@ -162,7 +162,7 @@
                     <div class="d-flex align-items-baseline gap-2 mb-2">
                         <h3 class="kpi-value mb-0 text-indigo">${{ number_format($monthlyRevenue, 2) }}</h3>
                         <span class="badge bg-purple-subtle text-purple border border-purple-subtle rounded-pill px-2 py-0.5" style="font-size: 0.7rem;">
-                            {{ $monthlyCheckIns }} {{ __('Folios') }}
+                            {{ $monthlyCheckIns }} {{ __('Leases') }}
                         </span>
                     </div>
 
@@ -174,7 +174,7 @@
                     </div>
 
                     <div class="d-flex justify-content-between kpi-subtext">
-                        <span>ADR: <strong>${{ number_format($adr, 2) }}</strong></span>
+                        <span>Avg Rent: <strong>${{ number_format($adr, 2) }}</strong></span>
                         <span>{{ __('Last Month') }}: ${{ number_format($lastMonthRevenue, 2) }}</span>
                     </div>
                 </div>
@@ -223,8 +223,8 @@
                             <i class="fa-solid fa-chart-pie text-emerald"></i>
                         </div>
                         <div>
-                            <h6 class="mb-0 fw-bold text-dark fs-6">{{ __('Room Status Distribution') }}</h6>
-                            <small class="text-muted" style="font-size: 0.75rem;">{{ $totalRooms }} {{ __('Total Inventory Units') }}</small>
+                            <h6 class="mb-0 fw-bold text-dark fs-6">{{ __('Property & Unit Status') }}</h6>
+                            <small class="text-muted" style="font-size: 0.75rem;">{{ $totalRooms }} {{ __('Total Real Estate Units') }}</small>
                         </div>
                     </div>
                 </div>
@@ -235,7 +235,7 @@
                         <!-- Center Donut Stat -->
                         <div class="chart-center-metric">
                             <div class="fs-4 fw-bold text-dark lh-1">{{ $totalRooms }}</div>
-                            <small class="text-muted text-uppercase" style="font-size: 0.65rem; letter-spacing: 0.5px;">{{ __('rooms.rooms') }}</small>
+                            <small class="text-muted text-uppercase" style="font-size: 0.65rem; letter-spacing: 0.5px;">{{ __('Units') }}</small>
                         </div>
                     </div>
 
@@ -263,9 +263,9 @@
         </div>
     </div>
 
-    <!-- 4. Secondary Analytics Row: 7-Day Flow Bar Chart & Room Category Distribution Donut -->
+    <!-- 4. Secondary Analytics Row: 7-Day Flow Bar Chart & Property Category Distribution Donut -->
     <div class="row g-3 mb-4">
-        <!-- Chart 3: 7-Day Front Desk Guest Flow (Dual Bar Chart) -->
+        <!-- Chart 3: 7-Day Move-In & Move-Out Flow (Dual Bar Chart) -->
         <div class="col-lg-7">
             <div class="card modern-section-card border-0 shadow-sm h-100">
                 <div class="card-header bg-white border-bottom py-3 px-3 px-md-4 d-flex align-items-center justify-content-between">
@@ -274,19 +274,19 @@
                             <i class="fa-solid fa-chart-column text-amber"></i>
                         </div>
                         <div>
-                            <h6 class="mb-0 fw-bold text-dark fs-6">{{ __('7-Day Front Desk Traffic Flow') }}</h6>
-                            <small class="text-muted" style="font-size: 0.75rem;">{{ __('Daily guest check-ins vs check-outs velocity') }}</small>
+                            <h6 class="mb-0 fw-bold text-dark fs-6">{{ __('7-Day Move-In & Move-Out Velocity') }}</h6>
+                            <small class="text-muted" style="font-size: 0.75rem;">{{ __('Daily tenant move-ins vs handover move-outs') }}</small>
                         </div>
                     </div>
 
                     <div class="d-flex align-items-center gap-3">
                         <span class="d-inline-flex align-items-center gap-1.5" style="font-size: 0.75rem;">
                             <span class="legend-color-dot bg-emerald"></span>
-                            <span class="text-muted">{{ __('Arrivals') }}</span>
+                            <span class="text-muted">{{ __('Move-Ins') }}</span>
                         </span>
                         <span class="d-inline-flex align-items-center gap-1.5" style="font-size: 0.75rem;">
                             <span class="legend-color-dot bg-warning"></span>
-                            <span class="text-muted">{{ __('Departures') }}</span>
+                            <span class="text-muted">{{ __('Move-Outs') }}</span>
                         </span>
                     </div>
                 </div>
@@ -299,7 +299,7 @@
             </div>
         </div>
 
-        <!-- Chart 4: Room Category Inventory & Revenue (Pie / Donut Chart) -->
+        <!-- Chart 4: Property Category Inventory & Revenue (Pie / Donut Chart) -->
         <div class="col-lg-5">
             <div class="card modern-section-card border-0 shadow-sm h-100">
                 <div class="card-header bg-white border-bottom py-3 px-3 px-md-4 d-flex align-items-center justify-content-between">
@@ -308,8 +308,8 @@
                             <i class="fa-solid fa-layer-group text-purple"></i>
                         </div>
                         <div>
-                            <h6 class="mb-0 fw-bold text-dark fs-6">{{ __('Room Category Distribution') }}</h6>
-                            <small class="text-muted" style="font-size: 0.75rem;">{{ __('Room inventory capacity by specification') }}</small>
+                            <h6 class="mb-0 fw-bold text-dark fs-6">{{ __('Property Category Distribution') }}</h6>
+                            <small class="text-muted" style="font-size: 0.75rem;">{{ __('Real estate inventory capacity by asset category') }}</small>
                         </div>
                     </div>
                 </div>
@@ -350,7 +350,7 @@
         </div>
     </div>
 
-    <!-- 5. Recent Front Desk Registrations Table (Clean Audit View) -->
+    <!-- 5. Recent Tenancy Agreements & Bookings Table -->
     <div class="card modern-section-card border-0 shadow-sm">
         <div class="card-header bg-white border-bottom py-3 px-3 px-md-4 d-flex align-items-center justify-content-between">
             <div class="d-flex align-items-center gap-2.5">
@@ -358,13 +358,13 @@
                     <i class="fa-solid fa-clock-rotate-left text-secondary"></i>
                 </div>
                 <div>
-                    <h6 class="mb-0 fw-bold text-dark fs-6">{{ __('Recent Front Desk Registrations') }}</h6>
-                    <small class="text-muted" style="font-size: 0.75rem;">{{ __('Real-time guest arrivals and stay records') }}</small>
+                    <h6 class="mb-0 fw-bold text-dark fs-6">{{ __('Recent Tenancy Agreements & Bookings') }}</h6>
+                    <small class="text-muted" style="font-size: 0.75rem;">{{ __('Real-time tenant agreements, leases, and deposit records') }}</small>
                 </div>
             </div>
 
             <span class="badge bg-slate-100 text-secondary border rounded-pill px-2.5 py-1" style="font-size: 0.72rem;">
-                {{ $recentCheckIns->count() }} {{ __('Recent Logs') }}
+                {{ $recentCheckIns->count() }} {{ __('Recent Records') }}
             </span>
         </div>
 
@@ -373,10 +373,10 @@
                 <table class="table table-hover align-middle mb-0 modern-table">
                     <thead>
                         <tr>
-                            <th class="ps-3">{{ __('Guest & Booking') }}</th>
-                            <th>{{ __('Room') }}</th>
-                            <th>{{ __('Dates') }}</th>
-                            <th class="text-end">{{ __('Paid') }}</th>
+                            <th class="ps-3">{{ __('Client & Agreement') }}</th>
+                            <th>{{ __('Property / Unit') }}</th>
+                            <th>{{ __('Lease Period') }}</th>
+                            <th class="text-end">{{ __('Deposit / Paid') }}</th>
                             <th class="pe-3 text-center">{{ __('Status') }}</th>
                         </tr>
                     </thead>
@@ -412,11 +412,11 @@
                                 <td class="pe-3 py-2.5 text-center">
                                     @if($checkIn->status === 'checked_in')
                                         <span class="badge badge-subtle-emerald rounded-pill px-2 py-1" style="font-size: 0.7rem;">
-                                            {{ __('Staying') }}
+                                            {{ __('Active Lease') }}
                                         </span>
                                     @elseif($checkIn->status === 'checked_out')
                                         <span class="badge bg-secondary-subtle text-secondary border rounded-pill px-2 py-1" style="font-size: 0.7rem;">
-                                            {{ __('Checked Out') }}
+                                            {{ __('Handed Over') }}
                                         </span>
                                     @else
                                         <span class="badge bg-light text-secondary border rounded-pill px-2 py-1" style="font-size: 0.7rem;">
@@ -432,8 +432,8 @@
                                         <div class="empty-icon-circle mb-2">
                                             <i class="fa-solid fa-inbox fa-2x text-secondary opacity-60"></i>
                                         </div>
-                                        <div class="fw-bold text-dark fs-6 mb-1">{{ __('No Check-Ins Logged Yet') }}</div>
-                                        <p class="text-muted small mb-0" style="max-width: 320px;">{{ __('Your front desk log is currently clear.') }}</p>
+                                        <div class="fw-bold text-dark fs-6 mb-1">{{ __('No Tenancy Agreements Logged Yet') }}</div>
+                                        <p class="text-muted small mb-0" style="max-width: 320px;">{{ __('Your agency transaction log is currently clear.') }}</p>
                                     </div>
                                 </td>
                             </tr>

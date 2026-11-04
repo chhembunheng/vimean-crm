@@ -1,18 +1,18 @@
 [
   {
-    "icon": "fa-chart-simple",
+    "icon": "fa-chart-pie",
     "sort": 1,
     "route": "dashboard.index",
     "translations": [
       {
         "locale": "en",
         "name": "Dashboard",
-        "description": "See a summary of what's happening in the system"
+        "description": "Real-time property occupancy, revenue, and agency analytics"
       },
       {
         "locale": "km",
         "name": "ផ្ទាំងគ្រប់គ្រង",
-        "description": "មើលសេចក្តីសង្ខេបអំពីអ្វីដែលកំពុងកើតឡើងនៅក្នុងប្រព័ន្ធ"
+        "description": "ស្ថិតិអចលនទ្រព្យ អត្រាជួល ចំណូល និងវិភាគអាជីវកម្មតាមពេលវេលាពិត"
       }
     ],
     "permissions": [
@@ -38,37 +38,37 @@
     ]
   },
   {
-    "icon": "fa-right-to-bracket",
+    "icon": "fa-file-contract",
     "sort": 2,
     "route": null,
     "translations": [
       {
         "locale": "en",
-        "name": "Check-In / Check-Out",
-        "description": "Guest check-in and check-out management"
+        "name": "Tenancy & Leases",
+        "description": "Manage lease agreements, bookings, move-ins, and move-outs"
       },
       {
         "locale": "km",
-        "name": "ចូលស្នាក់ / ចាកចេញ",
-        "description": "ការគ្រប់គ្រងចូលស្នាក់ និងចាកចេញភ្ញៀវ"
+        "name": "កិច្ចសន្យាជួល & ការកក់",
+        "description": "គ្រប់គ្រងកិច្ចសន្យាជួល ការកក់ ការប្រគល់ផ្ទះ និងការបញ្ចប់កិច្ចសន្យា"
       }
     ],
     "permissions": [],
     "children": [
       {
-        "icon": "fa-list",
+        "icon": "fa-list-check",
         "sort": 1,
         "route": "checkin.walkin.index",
         "translations": [
           {
             "locale": "en",
-            "name": "Check In List",
-            "description": "View all check-ins"
+            "name": "Leases & Deals Registry",
+            "description": "View all tenancy agreements and property booking records"
           },
           {
             "locale": "km",
-            "name": "បញ្ជីចូលស្នាក់",
-            "description": "មើលបញ្ជីចូលស្នាក់ទាំងអស់"
+            "name": "បញ្ជីកិច្ចសន្យាជួល & ការកក់",
+            "description": "មើលបញ្ជីកិច្ចសន្យាជួល និងកំណត់ត្រាកក់អចលនទ្រព្យទាំងអស់"
           }
         ],
         "permissions": [
@@ -132,19 +132,19 @@
         ]
       },
       {
-        "icon": "fa-plus",
+        "icon": "fa-file-signature",
         "sort": 2,
         "route": "checkin.walkin.add",
         "translations": [
           {
             "locale": "en",
-            "name": "Check In",
-            "description": "Process guest check-in"
+            "name": "New Tenancy / Booking",
+            "description": "Create a new tenancy lease or reservation booking"
           },
           {
             "locale": "km",
-            "name": "ចូលស្នាក់",
-            "description": "ដំណើរការចូលស្នាក់ភ្ញៀវ"
+            "name": "កិច្ចសន្យាជួលថ្មី / ការកក់",
+            "description": "បង្កើតកិច្ចសន្យាជួលថ្មី ឬការកក់អចលនទ្រព្យ"
           }
         ],
         "permissions": [
@@ -170,19 +170,19 @@
         ]
       },
       {
-        "icon": "fa-bed",
+        "icon": "fa-house-user",
         "sort": 3,
         "route": "checkin.staying.index",
         "translations": [
           {
             "locale": "en",
-            "name": "Staying Guests (In-House)",
-            "description": "Current staying guests"
+            "name": "Active Tenancies (Occupied)",
+            "description": "Currently occupied units and active tenant leases"
           },
           {
             "locale": "km",
-            "name": "ភ្ញៀវកំពុងស្នាក់",
-            "description": "ភ្ញៀវដែលកំពុងស្នាក់"
+            "name": "កិច្ចសន្យាជួលសកម្ម (មានអ្នកស្នាក់)",
+            "description": "យូនីតដែលមានអ្នកជួលស្នាក់នៅ និងកិច្ចសន្យាសកម្ម"
           }
         ],
         "permissions": [
@@ -227,19 +227,19 @@
         ]
       },
       {
-        "icon": "fa-right-from-bracket",
+        "icon": "fa-key",
         "sort": 5,
         "route": "checkout.checkout.index",
         "translations": [
           {
             "locale": "en",
-            "name": "Check-Out & Payment",
-            "description": "Guest checkout & payment"
+            "name": "Lease Handover & Move-Out",
+            "description": "Settle final rent, inspect unit, and release deposit"
           },
           {
             "locale": "km",
-            "name": "ចាកចេញ និងទូទាត់ប្រាក់",
-            "description": "ចេញស្នាក់ និងទូទាត់ប្រាក់"
+            "name": "ការប្រគល់ផ្ទះ & បញ្ចប់កិច្ចសន្យា",
+            "description": "ទូទាត់ប្រាក់កក់ ត្រួតពិនិត្យយូនីត និងប្រគល់សោរ"
           }
         ],
         "permissions": [
@@ -271,13 +271,13 @@
         "translations": [
           {
             "locale": "en",
-            "name": "Void / Cancel Stay",
-            "description": "View cancelled stays"
+            "name": "Cancelled Agreements",
+            "description": "Review cancelled or voided real estate transactions"
           },
           {
             "locale": "km",
-            "name": "លុប / បោះបង់ការស្នាក់",
-            "description": "មើលការស្នាក់ដែលបានបោះបង់"
+            "name": "កិច្ចសន្យាដែលបានលុបចោល",
+            "description": "ពិនិត្យមើលកិច្ចសន្យា ឬការកក់ដែលបានលុបចោល"
           }
         ],
         "permissions": [
@@ -305,37 +305,37 @@
     ]
   },
   {
-    "icon": "fa-bed",
+    "icon": "fa-building",
     "sort": 4,
     "route": null,
     "translations": [
       {
         "locale": "en",
-        "name": "Room Management",
-        "description": "Room status and management"
+        "name": "Properties & Units",
+        "description": "Manage property listings, condominiums, borey houses, and towers"
       },
       {
         "locale": "km",
-        "name": "ការគ្រប់គ្រងបន្ទប់",
-        "description": "ស្ថានភាព និងការគ្រប់គ្រងបន្ទប់"
+        "name": "គ្រប់គ្រងអចលនទ្រព្យ & យូនីត",
+        "description": "គ្រប់គ្រងបញ្ជីអចលនទ្រព្យ ខុនដូ ផ្ទះបុរី ដីឡូត៍ និងអគារ"
       }
     ],
     "permissions": [],
     "children": [
       {
-        "icon": "fa-building",
+        "icon": "fa-map-location-dot",
         "sort": 0,
         "route": "rooms.floor.index",
         "translations": [
           {
             "locale": "en",
-            "name": "Floors",
-            "description": "Floor management"
+            "name": "Projects, Towers & Zones",
+            "description": "Manage developments, high-rise towers, and borey zones"
           },
           {
             "locale": "km",
-            "name": "ជាន់",
-            "description": "ការគ្រប់គ្រងជាន់"
+            "name": "គម្រោង អគារ & តំបន់",
+            "description": "គ្រប់គ្រងគម្រោងអភិវឌ្ឍន៍ អគារខុនដូ និងតំបន់បុរី"
           }
         ],
         "permissions": [
@@ -418,19 +418,19 @@
         ]
       },
       {
-        "icon": "fa-list",
+        "icon": "fa-city",
         "sort": 1,
         "route": "rooms.list.index",
         "translations": [
           {
             "locale": "en",
-            "name": "Room List",
-            "description": "List of all rooms"
+            "name": "Property & Unit Directory",
+            "description": "Inventory of all condominiums, villas, shophouses, and offices"
           },
           {
             "locale": "km",
-            "name": "បញ្ជីបន្ទប់",
-            "description": "បញ្ជីបន្ទប់ទាំងអស់"
+            "name": "បញ្ជីអចលនទ្រព្យ & យូនីត",
+            "description": "បញ្ជីសារពើភ័ណ្ឌខុនដូ វីឡា ផ្ទះអាជីវកម្ម និងការិយាល័យ"
           }
         ],
         "permissions": [
@@ -513,19 +513,19 @@
         ]
       },
       {
-        "icon": "fa-tags",
+        "icon": "fa-shapes",
         "sort": 2,
         "route": "rooms.type.index",
         "translations": [
           {
             "locale": "en",
-            "name": "Room Type",
-            "description": "Room types management"
+            "name": "Property Types (Condo, Borey, Land)",
+            "description": "Categories: Condo, Villa, Shophouse, Land, Office"
           },
           {
             "locale": "km",
-            "name": "ប្រភេទបន្ទប់",
-            "description": "ការគ្រប់គ្រងប្រភេទបន្ទប់"
+            "name": "ប្រភេទអចលនទ្រព្យ (ខុនដូ, បុរី, ដី)",
+            "description": "ប្រភេទ: ខុនដូ វីឡា ផ្ទះអាជីវកម្ម ដីឡូត៍ ការិយាល័យ"
           }
         ],
         "permissions": [
@@ -608,19 +608,19 @@
         ]
       },
       {
-        "icon": "fa-dollar-sign",
+        "icon": "fa-tags",
         "sort": 3,
         "route": "rooms.pricing.index",
         "translations": [
           {
             "locale": "en",
-            "name": "Room Pricing",
-            "description": "Room pricing management"
+            "name": "Rental & Sale Benchmark Rates",
+            "description": "Monthly rent, sale prices, and management fee matrix"
           },
           {
             "locale": "km",
-            "name": "តម្លៃបន្ទប់",
-            "description": "ការគ្រប់គ្រងតម្លៃបន្ទប់"
+            "name": "តារាងតម្លៃលក់ & ថ្លៃជួល",
+            "description": "តម្លៃជួលប្រចាំខែ តម្លៃលក់ និងថ្លៃសេវាគ្រប់គ្រង"
           }
         ],
         "permissions": [
@@ -703,19 +703,19 @@
         ]
       },
       {
-        "icon": "fa-info-circle",
+        "icon": "fa-signal",
         "sort": 4,
         "route": "rooms.status.index",
         "translations": [
           {
             "locale": "en",
-            "name": "Room Status",
-            "description": "Room status management"
+            "name": "Listing Statuses",
+            "description": "Available, Reserved, Rented, Sold, Maintenance"
           },
           {
             "locale": "km",
-            "name": "ស្ថានភាពបន្ទប់",
-            "description": "ការគ្រប់គ្រងស្ថានភាពបន្ទប់"
+            "name": "ស្ថានភាពអចលនទ្រព្យ",
+            "description": "ទំនេរ កក់រួច ជួលរួច លក់ដាច់ កំពុងជួសជុល"
           }
         ],
         "permissions": [
@@ -800,37 +800,37 @@
     ]
   },
   {
-    "icon": "fa-users",
+    "icon": "fa-users-viewfinder",
     "sort": 4.5,
     "route": null,
     "translations": [
       {
         "locale": "en",
-        "name": "Guest Management",
-        "description": "Guest profiles and management"
+        "name": "CRM & Client Directory",
+        "description": "Real estate leads, property buyers, tenants, and landlords"
       },
       {
         "locale": "km",
-        "name": "ការគ្រប់គ្រងភ្ញៀវ",
-        "description": "ប្រវត្តិរូបភ្ញៀវ និងការគ្រប់គ្រង"
+        "name": "គ្រប់គ្រងអតិថិជន & អ្នកចាប់អារម្មណ៍",
+        "description": "អតិថិជនសក្តានុពល អ្នកទិញ អ្នកជួល និងម្ចាស់អចលនទ្រព្យ"
       }
     ],
     "permissions": [],
     "children": [
       {
-        "icon": "fa-list",
+        "icon": "fa-address-book",
         "sort": 0,
         "route": "guests.list.index",
         "translations": [
           {
             "locale": "en",
-            "name": "Guest List",
-            "description": "List of all guests"
+            "name": "Leads, Buyers & Tenants",
+            "description": "Manage customer relations, buyer preferences, and tenant records"
           },
           {
             "locale": "km",
-            "name": "បញ្ជីភ្ញៀវ",
-            "description": "បញ្ជីភ្ញៀវទាំងអស់"
+            "name": "បញ្ជីអតិថិជន អ្នកទិញ & អ្នកជួល",
+            "description": "គ្រប់គ្រងទំនាក់ទំនងអតិថិជន តម្រូវការទិញ និងប្រវត្តិអ្នកជួល"
           }
         ],
         "permissions": [
@@ -978,31 +978,31 @@
     "translations": [
       {
         "locale": "en",
-        "name": "Billing / Invoice",
-        "description": "Invoices and billing management"
+        "name": "Billing & Rent Collection",
+        "description": "Monthly rent invoices, utilities (EDC/water), and management fees"
       },
       {
         "locale": "km",
-        "name": "វិក័យប័ត្រ / វិក័យប័ត្រ",
-        "description": "ការគ្រប់គ្រងវិក័យប័ត្រ"
+        "name": "វិក្កយបត្រ & ការប្រមូលថ្លៃជួល",
+        "description": "វិក្កយបត្រថ្លៃជួលប្រចាំខែ អគ្គិសនី ទឹក និងថ្លៃសេវាអគារ"
       }
     ],
     "permissions": [],
     "children": [
       {
-        "icon": "fa-list",
+        "icon": "fa-receipt",
         "sort": 1,
         "route": "billing.list.index",
         "translations": [
           {
             "locale": "en",
-            "name": "Payment Invoice",
-            "description": "Payment invoices"
+            "name": "Rent & Utility Invoices",
+            "description": "Invoices for monthly rents, EDC electricity, water, and management fees"
           },
           {
             "locale": "km",
-            "name": "វិក័យប័ត្រទូទាត់",
-            "description": "វិក័យប័ត្រទូទាត់"
+            "name": "វិក្កយបត្រថ្លៃជួល & ថ្លៃសេវា",
+            "description": "វិក្កយបត្រថ្លៃជួល អគ្គិសនី ទឹក និងថ្លៃសេវាគ្រប់គ្រងអគារ"
           }
         ],
         "permissions": [
@@ -1068,19 +1068,19 @@
     ]
   },
   {
-    "icon": "fa-chart-line",
+    "icon": "fa-chart-column",
     "sort": 10,
     "route": null,
     "translations": [
       {
         "locale": "en",
-        "name": "Reports",
-        "description": "Hotel and police reports"
+        "name": "Reports & Analytics",
+        "description": "Financial revenue reports, rental yields, and client acquisition"
       },
       {
         "locale": "km",
-        "name": "របាយការណ៍",
-        "description": "របាយការណ៍សណ្ឋាគារ"
+        "name": "របាយការណ៍ & ស្ថិតិ",
+        "description": "របាយការណ៍ចំណូល ផលទុនជួល និងស្ថិតិអតិថិជន"
       }
     ],
     "permissions": [],
@@ -1092,13 +1092,13 @@
         "translations": [
           {
             "locale": "en",
-            "name": "Daily Report",
-            "description": "Daily income"
+            "name": "Daily Cash Flow & Collections",
+            "description": "Daily rent receipts, security deposits, and booking revenue"
           },
           {
             "locale": "km",
-            "name": "របាយការណ៍ប្រចាំថ្ងៃ",
-            "description": "ប្រាក់ចំណូលប្រចាំថ្ងៃ"
+            "name": "របាយការណ៍សាច់ប្រាក់ប្រចាំថ្ងៃ",
+            "description": "ចំណូលថ្លៃជួលប្រចាំថ្ងៃ ប្រាក់កក់ និងចំណូលពីការកក់"
           }
         ],
         "permissions": [
@@ -1124,19 +1124,19 @@
         ]
       },
       {
-        "icon": "fa-calendar-week",
+        "icon": "fa-calendar-days",
         "sort": 2,
         "route": "reports.monthly.index",
         "translations": [
           {
             "locale": "en",
-            "name": "Monthly Report",
-            "description": "Monthly income"
+            "name": "Monthly Rental Yield & Revenue",
+            "description": "Monthly gross collections, agent commissions, and occupancy yield"
           },
           {
             "locale": "km",
-            "name": "របាយការណ៍ប្រចាំខែ",
-            "description": "ប្រាក់ចំណូលប្រចាំខែ"
+            "name": "របាយការណ៍ចំណូលថ្លៃជួលប្រចាំខែ",
+            "description": "ចំណូលថ្លៃជួលប្រចាំខែ កម្រៃជើងសារ និងអត្រាផលទុនជួល"
           }
         ],
         "permissions": [
@@ -1168,13 +1168,13 @@
         "translations": [
           {
             "locale": "en",
-            "name": "Guest Report",
-            "description": "Guest report"
+            "name": "Client & Tenant Directory Report",
+            "description": "Analysis of buyer demographics, tenant history, and nationalities"
           },
           {
             "locale": "km",
-            "name": "របាយការណ៍ភ្ញៀវ",
-            "description": "របាយការណ៍ភ្ញៀវ"
+            "name": "របាយការណ៍អតិថិជន & អ្នកជួល",
+            "description": "ការវិភាគប្រវត្តិអតិថិជន ប្រជាសាស្ត្រ និងសញ្ជាតិអ្នកជួល"
           }
         ],
         "permissions": [
@@ -1208,31 +1208,31 @@
     "translations": [
       {
         "locale": "en",
-        "name": "Settings",
-        "description": "System configuration and settings"
+        "name": "Settings & Administration",
+        "description": "Agent management, roles, permissions, and system configurations"
       },
       {
         "locale": "km",
-        "name": "ការកំណត់",
-        "description": "ការកំណត់រចនាសម្ព័ន្ធប្រព័ន្ធ"
+        "name": "ការកំណត់ & រដ្ឋបាលប្រព័ន្ធ",
+        "description": "ការគ្រប់គ្រងភ្នាក់ងារ តួនាទី សិទ្ធិ និងការកំណត់ប្រព័ន្ធ"
       }
     ],
     "permissions": [],
     "children": [
       {
-        "icon": "fa-universal-access",
+        "icon": "fa-user-tie",
         "sort": 1,
         "route": "settings.users.index",
         "translations": [
           {
             "locale": "en",
-            "name": "Users",
-            "description": "User management"
+            "name": "Users & Real Estate Agents",
+            "description": "Manage agent profiles, brokers, and staff accounts"
           },
           {
             "locale": "km",
-            "name": "អ្នកប្រើប្រាស់",
-            "description": "ការគ្រប់គ្រងអ្នកប្រើប្រាស់"
+            "name": "អ្នកប្រើប្រាស់ & ភ្នាក់ងារលក់",
+            "description": "គ្រប់គ្រងគណនីភ្នាក់ងារលក់ និងបុគ្គលិកប្រព័ន្ធ"
           }
         ],
         "permissions": [
@@ -1315,19 +1315,19 @@
         ]
       },
       {
-        "icon": "fa-user-shield",
+        "icon": "fa-shield-halved",
         "sort": 2,
         "route": "settings.roles.index",
         "translations": [
           {
             "locale": "en",
-            "name": "Roles & Permission",
-            "description": "Role and permission management"
+            "name": "Roles & Permissions",
+            "description": "Role-based access control for admin, managers, and agents"
           },
           {
             "locale": "km",
-            "name": "តួនាទី និងសិទ្ធិ",
-            "description": "ការគ្រប់គ្រងតួនាទី និងសិទ្ធិ"
+            "name": "តួនាទី និងសិទ្ធិប្រើប្រាស់",
+            "description": "កំណត់សិទ្ធិប្រើប្រាស់តាមតួនាទី (Admin, Manager, Agent)"
           }
         ],
         "permissions": [
@@ -1410,19 +1410,19 @@
         ]
       },
       {
-        "icon": "fa-list",
+        "icon": "fa-bars-staggered",
         "sort": 3,
         "route": "settings.menus.index",
         "translations": [
           {
             "locale": "en",
             "name": "Menu Management",
-            "description": "Menu management"
+            "description": "Configure dynamic portal navigation and permissions"
           },
           {
             "locale": "km",
-            "name": "ការគ្រប់គ្រងម៉ឺនុយ",
-            "description": "ការគ្រប់គ្រងម៉ឺនុយ"
+            "name": "ការគ្រប់គ្រងម៉ឺនុយប្រព័ន្ធ",
+            "description": "រៀបចំរចនាសម្ព័ន្ធម៉ឺនុយ និងសិទ្ធិដំណើរការ"
           }
         ],
         "permissions": [
@@ -1512,12 +1512,12 @@
           {
             "locale": "en",
             "name": "Exchange Rate (USD / KHR)",
-            "description": "Exchange rate management"
+            "description": "Official NBC exchange rate for property billing in Cambodia"
           },
           {
             "locale": "km",
             "name": "អត្រាប្តូរប្រាក់ (ដុល្លារ / រៀល)",
-            "description": "ការគ្រប់គ្រងអត្រាប្តូរប្រាក់"
+            "description": "អត្រាប្តូរប្រាក់ផ្លូវការសម្រាប់ចេញវិក្កយបត្រនៅកម្ពុជា"
           }
         ],
         "permissions": [
@@ -1600,19 +1600,19 @@
         ]
       },
       {
-        "icon": "fa-cogs",
+        "icon": "fa-gear",
         "sort": 5,
         "route": "settings.system-configuration.index",
         "translations": [
           {
             "locale": "en",
-            "name": "System Configuration",
-            "description": "Configure hotel and system settings"
+            "name": "Pointer Asia Profile & Settings",
+            "description": "Pointer Property corporate branding, contact info, and watermark"
           },
           {
             "locale": "km",
-            "name": "ការកំណត់ប្រព័ន្ធ",
-            "description": "កំណត់រចនាសម្ព័ន្ធសណ្ឋាគារ និងប្រព័ន្ធ"
+            "name": "ព័ត៌មានក្រុមហ៊ុន Pointer Asia",
+            "description": "ម៉ាកយីហោក្រុមហ៊ុន ព័ត៌មានទំនាក់ទំនង និងការកំណត់ទូទៅ"
           }
         ],
         "permissions": [
@@ -1657,19 +1657,19 @@
         ]
       },
       {
-        "icon": "fa-history",
+        "icon": "fa-clock-rotate-left",
         "sort": 6,
         "route": "activity-logs.index",
         "translations": [
           {
             "locale": "en",
-            "name": "Activity Logs",
-            "description": "User activity audit logs"
+            "name": "Activity Audit Trail",
+            "description": "Security audit trail of user actions and record modifications"
           },
           {
             "locale": "km",
-            "name": "កំណត់ហេតុសកម្មភាព",
-            "description": "កំណត់ហេតុសកម្មភាពរបស់អ្នកប្រើប្រាស់"
+            "name": "កំណត់ហេតុសកម្មភាពប្រព័ន្ធ",
+            "description": "តាមដានសកម្មភាពអ្នកប្រើប្រាស់ និងការកែប្រែទិន្នន័យ"
           }
         ],
         "permissions": [
@@ -1714,19 +1714,19 @@
         ]
       },
       {
-        "icon": "fa-user",
+        "icon": "fa-circle-user",
         "sort": 7,
         "route": "settings.my-account.index",
         "translations": [
           {
             "locale": "en",
-            "name": "My Account",
-            "description": "My account settings"
+            "name": "My Profile",
+            "description": "Personal agent profile and password settings"
           },
           {
             "locale": "km",
-            "name": "គណនីរបស់ខ្ញុំ",
-            "description": "ការកំណត់គណនីរបស់ខ្ញុំ"
+            "name": "គណនីផ្ទាល់ខ្លួន",
+            "description": "ព័ត៌មានផ្ទាល់ខ្លួន និងការប្តូរពាក្យសម្ងាត់"
           }
         ],
         "permissions": [

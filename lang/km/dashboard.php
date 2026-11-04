@@ -3,45 +3,45 @@
 return [
 
     // Welcome Section
-    'welcome_message' => 'សូមស្វាគមន៍មកកាន់ផ្ទាំងគ្រប់គ្រង HMS',
-    'welcome_description' => 'គ្រប់គ្រងប្រតិបត្តិការសណ្ឋាគាររបស់អ្នកដោយមានប្រសិទ្ធភាពជាមួយនឹងការយល់ដឹងតាមពេលវេលាពិត និងរបាយការណ៍ទូលំទូលាយ។',
-    'live_hotel_operations' => 'ប្រតិបត្តិការសណ្ឋាគារផ្ទាល់ និងទិដ្ឋភាពទូទៅនៃដំណើរការ',
+    'welcome_message' => 'សូមស្វាគមន៍មកកាន់ផ្ទាំងគ្រប់គ្រង Pointer Asia CRM',
+    'welcome_description' => 'ស្ថិតិបញ្ជីអចលនទ្រព្យ អត្រាជួល ទំនាក់ទំនងអតិថិជន និងលំហូរហិរញ្ញវត្ថុកិច្ចសន្យាជួលតាមពេលវេលាពិត។',
+    'live_hotel_operations' => 'ប្រតិបត្តិការភ្នាក់ងារអចលនទ្រព្យ & ការគ្រប់គ្រងអចលនវត្ថុ',
     'good_morning' => 'អរុណសួស្តី',
     'good_afternoon' => 'ទិវាសួស្តី',
     'good_evening' => 'សាយ័ណ្ហសួស្តី',
 
     // Statistics Cards
-    'total_rooms' => 'ចំនួនបន្ទប់សរុប',
-    'occupancy_rate' => 'អត្រាការប្រើប្រាស់',
-    'occupied' => 'បានប្រើ',
-    'available_rooms' => 'បន្ទប់ទំនេរ',
-    'occupied_rooms' => 'បន្ទប់មានភ្ញៀវ',
-    'today_check_ins' => 'ការចូលស្នាក់នៅថ្ងៃនេះ',
-    'today_check_outs' => 'ការចាកចេញថ្ងៃនេះ',
-    'today_revenue' => 'ចំណូលថ្ងៃនេះ',
-    'in_house_guests' => 'ភ្ញៀវកំពុងស្នាក់នៅ',
+    'total_rooms' => 'ចំនួនអចលនទ្រព្យ/យូនីតសរុប',
+    'occupancy_rate' => 'អត្រាការជួល (Occupancy Rate)',
+    'occupied' => 'ជួលរួច / លក់',
+    'available_rooms' => 'អចលនទ្រព្យទំនេរ (Listings)',
+    'occupied_rooms' => 'យូនីតជួលរួច / លក់',
+    'today_check_ins' => 'កិច្ចសន្យាថ្មី & ការកក់ថ្ងៃនេះ',
+    'today_check_outs' => 'ការប្រគល់ផ្ទះ & ចាកចេញថ្ងៃនេះ',
+    'today_revenue' => 'ចំណូលប្រមូលបានថ្ងៃនេះ',
+    'in_house_guests' => 'អ្នកជួល & អ្នកទិញសកម្ម',
     'cashflow_today' => 'លំហូរសាច់ប្រាក់ប្រមូលបានថ្ងៃនេះ',
     'vs_last_month' => 'ធៀបនឹងខែមុន',
     'last_6_months' => '៦ខែចុងក្រោយ',
 
     // Monthly Overview
     'monthly_overview' => 'ទិដ្ឋភាពប្រចាំខែ',
-    'monthly_check_ins' => 'ការចូលស្នាក់នៅប្រចាំខែ',
-    'monthly_revenue' => 'ចំណូលប្រចាំខែ',
+    'monthly_check_ins' => 'កិច្ចសន្យា & ការលក់ប្រចាំខែ',
+    'monthly_revenue' => 'ចំណូលថ្លៃជួល & កម្រៃជើងសារប្រចាំខែ',
     'last_month' => 'ខែមុន',
 
     // Charts and Analytics
-    'room_status' => 'ស្ថានភាពបន្ទប់',
-    'revenue_trend' => 'ទិសដៅចំណូល',
-    'revenue_by_room_type' => 'ចំណូលតាមប្រភេទបន្ទប់',
-    'room_inventory' => 'បញ្ជីបន្ទប់តាមប្រភេទ',
+    'room_status' => 'ស្ថានភាពអចលនទ្រព្យ',
+    'revenue_trend' => 'ទិសដៅចំណូលប្រចាំខែ (USD)',
+    'revenue_by_room_type' => 'ចំណូលតាមប្រភេទអចលនទ្រព្យ',
+    'room_inventory' => 'បញ្ជីអចលនទ្រព្យតាមប្រភេទ',
 
     // Recent Activity
-    'recent_check_ins' => 'ការចូលស្នាក់នៅថ្មីៗ',
-    'no_recent_checkins' => 'មិនទាន់មានការចូលស្នាក់នៅថ្មីៗនៅឡើយទេ',
-    'create_walkin' => 'ការចូលស្នាក់នៅថ្មី (Walk-in)',
-    'view_all_rooms' => 'មើលបន្ទប់ទាំងអស់',
-    'view_all_checkins' => 'មើលភ្ញៀវស្នាក់នៅទាំងអស់',
+    'recent_check_ins' => 'កិច្ចសន្យា & ការលក់ថ្មីៗ',
+    'no_recent_checkins' => 'មិនទាន់មានកិច្ចសន្យាថ្មីៗនៅឡើយទេ',
+    'create_walkin' => 'បង្កើតកិច្ចសន្យាជួល / ការកក់ថ្មី',
+    'view_all_rooms' => 'មើលអចលនទ្រព្យទាំងអស់',
+    'view_all_checkins' => 'មើលកិច្ចសន្យាជួលសកម្ម',
 
     // Quick Actions
     'quick_actions' => 'សកម្មភាពរហ័ស',

@@ -2,7 +2,6 @@
 
 namespace Database\Seeders;
 
-use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 use App\Models\RoomPricing;
 use App\Models\RoomType;
@@ -16,26 +15,30 @@ class RoomPricingSeeder extends Seeder
     {
         $roomTypes = RoomType::all();
 
+        // Monthly rental benchmark rates in USD
         $pricingData = [
-            15.00, // Single Room (Fan)
-            18.00, // Single Room (AC)
-            22.00, // Double Room (AC)
-            25.00, // Twin Room (AC)
-            20.00, // Twin Room (Fan)
-            35.00, // Dormitory Room
+            550.00,  // Condo 1-Bedroom (Modern)
+            900.00,  // Condo 2-Bedroom (Family)
+            1400.00, // Borey Shophouse (Commercial)
+            1800.00, // Borey Twin Villa (Gated Estate)
+            3200.00, // Executive Single Villa (Luxury)
+            2500.00, // Grade A Commercial Office
         ];
 
         foreach ($roomTypes as $index => $roomType) {
             if (isset($pricingData[$index])) {
-                // Create per night pricing only
-                RoomPricing::create([
-                    'room_type_id' => $roomType->id,
-                    'price' => $pricingData[$index],
-                    'pricing_type' => 'night',
-                    'currency' => 'USD',
-                    'effective_from' => now()->format('Y-m-d'),
-                    'is_active' => true,
-                ]);
+                RoomPricing::updateOrCreate(
+                    [
+                        'room_type_id' => $roomType->id,
+                        'pricing_type' => 'night', // maps to lease rate cycle
+                    ],
+                    [
+                        'price' => $pricingData[$index],
+                        'currency' => 'USD',
+                        'effective_from' => now()->startOfYear()->format('Y-m-d'),
+                        'is_active' => true,
+                    ]
+                );
             }
         }
     }

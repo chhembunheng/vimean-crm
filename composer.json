@@ -1,8 +1,8 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "laravel/laravel",
+    "name": "pointer/crm",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
+    "description": "Pointer Asia Real Estate CRM and Property Management System.",
     "keywords": [
         "laravel",
         "framework"

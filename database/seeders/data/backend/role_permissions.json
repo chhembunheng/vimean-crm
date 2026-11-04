@@ -1,7 +1,9 @@
 {
   "Administrator": {
     "description": "Full system access",
-    "permissions": ["*"]
+    "permissions": [
+      "*"
+    ]
   },
   "Manager": {
     "description": "Management level access to most functions",
@@ -77,6 +79,60 @@
     ]
   },
   "Accounting": {
+    "description": "Financial and accounting operations",
+    "permissions": [
+      "dashboard.index",
+      "billing.*",
+      "payments.*",
+      "reports.financial",
+      "reports.revenue"
+    ]
+  },
+  "Property Manager": {
+    "description": "Management level access to most functions",
+    "permissions": [
+      "dashboard.*",
+      "checkin.*",
+      "checkout.*",
+      "rooms.*",
+      "guests.*",
+      "reports.*",
+      "settings.users.*",
+      "settings.menus.*"
+    ]
+  },
+  "Sales Consultant": {
+    "description": "Front desk operations and guest services",
+    "permissions": [
+      "dashboard.index",
+      "checkin.*",
+      "checkout.*",
+      "rooms.list.index",
+      "rooms.list.edit",
+      "guests.*",
+      "reports.checkin",
+      "reports.checkout"
+    ]
+  },
+  "Property Inspector": {
+    "description": "Room cleaning and maintenance tasks",
+    "permissions": [
+      "dashboard.index",
+      "rooms.status.*",
+      "maintenance.*",
+      "reports.housekeeping"
+    ]
+  },
+  "Facility Technician": {
+    "description": "Technical maintenance and repairs",
+    "permissions": [
+      "dashboard.index",
+      "maintenance.*",
+      "rooms.status.*",
+      "reports.maintenance"
+    ]
+  },
+  "Real Estate Accountant": {
     "description": "Financial and accounting operations",
     "permissions": [
       "dashboard.index",

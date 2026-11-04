@@ -20,5 +20,6 @@ class DatabaseSeeder extends Seeder
         $this->call(RoomPricingSeeder::class);
         $this->call(FloorSeeder::class);
         $this->call(RoomSeeder::class);
+        $this->call(RealEstateDemoSeeder::class);
     }
 }

@@ -6,33 +6,33 @@
       {
         "locale": "en",
         "name": "Administrator",
-        "description": "Administrator with full access"
+        "description": "Executive administrator with full system and agency access"
       },
       {
         "locale": "km",
         "name": "អ្នកគ្រប់គ្រង",
-        "description": "អ្នកគ្រប់គ្រងដែលមានលទ្ធិសមរម្យពេញលេញ"
+        "description": "អ្នកគ្រប់គ្រងជាន់ខ្ពស់ដែលមានសិទ្ធិពេញលេញលើប្រព័ន្ធ"
       }
     ],
     "users": [
       {
         "username": "admin",
-        "email": "admin@hotel.com",
+        "email": "admin@pointerasia.com",
         "phone": "+85516467236",
         "gender": "male",
-        "address": "Phnom Penh, Cambodia",
+        "address": "The Point Mall, Mao Tse Toung Blvd, Phnom Penh",
         "translations": [
           {
             "locale": "en",
-            "first_name": "Hotel",
-            "last_name": "Administrator",
-            "address": "Phnom Penh, Cambodia"
+            "first_name": "Pointer",
+            "last_name": "Admin",
+            "address": "Office U7, The Point Community Mall, Phnom Penh"
           },
           {
             "locale": "km",
-            "first_name": "អាដមីនីស្ត្រាទ័រ",
-            "last_name": "សណ្ឋាគារ",
-            "address": "ភ្នំពេញ ប្រទេសកម្ពុជា"
+            "first_name": "អ្នកគ្រប់គ្រង",
+            "last_name": "ភ័ញធ័រ",
+            "address": "អគារ ដឹ ភ័ញ ខមម្ញូនីធី ម៉ល ភ្នំពេញ"
           }
         ]
       }
@@ -44,19 +44,19 @@
     "translations": [
       {
         "locale": "en",
-        "name": "Manager",
-        "description": "Hotel manager with supervisory access"
+        "name": "Property Manager",
+        "description": "Property manager overseeing listings, tenancies, and agent operations"
       },
       {
         "locale": "km",
-        "name": "អ្នកគ្រប់គ្រង",
-        "description": "អ្នកគ្រប់គ្រងសណ្ឋាគារដែលមានសិទ្ធិឃ្លាំមើល"
+        "name": "ប្រធានគ្រប់គ្រងអចលនទ្រព្យ",
+        "description": "គ្រប់គ្រងបញ្ជីអចលនទ្រព្យ កិច្ចសន្យាជួល និងប្រតិបត្តិការភ្នាក់ងារ"
       }
     ],
     "users": [
       {
         "username": "manager",
-        "email": "manager@hotel.com",
+        "email": "manager@pointerasia.com",
         "phone": "+85512345678",
         "gender": "male",
         "address": "Phnom Penh, Cambodia",
@@ -83,19 +83,19 @@
     "translations": [
       {
         "locale": "en",
-        "name": "Front Desk",
-        "description": "Front desk staff for check-ins and customer service"
+        "name": "Sales Consultant",
+        "description": "Real estate agent managing client inquiries, viewings, and booking deals"
       },
       {
         "locale": "km",
-        "name": "មន្ទីរទទួល",
-        "description": "បុគ្គលិកមន្ទីរទទួលសម្រាប់ការចុះឈ្មោះនិងសេវាកម្មអតិថិជន"
+        "name": "ភ្នាក់ងារលក់ & ពិគ្រោះយោបល់",
+        "description": "គ្រប់គ្រងអតិថិជនសក្តានុពល ការនាំមើលផ្ទះ និងការកក់"
       }
     ],
     "users": [
       {
         "username": "frontdesk",
-        "email": "frontdesk@hotel.com",
+        "email": "agent@pointerasia.com",
         "phone": "+85523456789",
         "gender": "female",
         "address": "Phnom Penh, Cambodia",
@@ -122,13 +122,13 @@
     "translations": [
       {
         "locale": "en",
-        "name": "Housekeeping",
-        "description": "Housekeeping and cleaning staff"
+        "name": "Property Inspector",
+        "description": "Conducts property handover, move-in/move-out checks, and facility audits"
       },
       {
         "locale": "km",
-        "name": "អ្នកថែទាំបន្ទប់",
-        "description": "បុគ្គលិកថែទាំបន្ទប់និងអ្នកសម្អាត"
+        "name": "មន្ត្រីត្រួតពិនិត្យអចលនទ្រព្យ",
+        "description": "ត្រួតពិនិត្យស្ថានភាពផ្ទះ ពេលចូល និងពេលចាកចេញ"
       }
     ],
     "users": [
@@ -161,13 +161,13 @@
     "translations": [
       {
         "locale": "en",
-        "name": "Maintenance",
-        "description": "Maintenance and technical staff"
+        "name": "Facility Technician",
+        "description": "Handles aircon servicing, electrical, plumbing, and property upkeep"
       },
       {
         "locale": "km",
-        "name": "អ្នកជួសជុល",
-        "description": "បុគ្គលិកជួសជុលនិងបច្ចេកទេស"
+        "name": "ជាងបច្ចេកទេស & ជួសជុល",
+        "description": "ទទួលបន្ទុកជួសជុលម៉ាស៊ីនត្រជាក់ ទឹក ភ្លើង និងថែទាំអគារ"
       }
     ],
     "users": [
@@ -317,19 +317,19 @@
     "translations": [
       {
         "locale": "en",
-        "name": "Accounting",
-        "description": "Accounting and finance staff"
+        "name": "Real Estate Accountant",
+        "description": "Oversees rent collection, KHQR payouts, invoices, and landlord disbursements"
       },
       {
         "locale": "km",
-        "name": "គណនេយ្យ",
-        "description": "បុគ្គលិកគណនេយ្យនិងហិរញ្ញវត្ថុ"
+        "name": "គណនេយ្យករអចលនទ្រព្យ",
+        "description": "គ្រប់គ្រងការប្រមូលថ្លៃជួល វិក្កយបត្រ និងការទូទាត់ជូនម្ចាស់ផ្ទះ"
       }
     ],
     "users": [
       {
         "username": "accounting",
-        "email": "accounting@hotel.com",
+        "email": "accountant@pointerasia.com",
         "phone": "+85589012345",
         "gender": "female",
         "address": "Phnom Penh, Cambodia",

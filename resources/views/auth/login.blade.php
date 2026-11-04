@@ -37,8 +37,8 @@
                                 </div>
                             </div>
 
-                            <h4 class="text-center mb-1 text-primary">{{ $currentLocale === 'km' ? 'សូមស្វាគមន៍' : 'Welcome Back' }}</h4>
-                            <p class="text-center mb-3 text-muted">{{ $currentLocale === 'km' ? 'សូមចូលប្រើប្រាស់ដើម្បីបន្តទៅកាន់ប្រព័ន្ធគ្រប់គ្រងសណ្ឋាគារ។' : 'Sign in to continue to Hotel Management System.' }}</p>
+                            <h4 class="text-center mb-1 text-primary">{{ $currentLocale === 'km' ? 'សូមស្វាគមន៍មកកាន់ Pointer Asia' : 'Welcome to Pointer Asia' }}</h4>
+                            <p class="text-center mb-3 text-muted">{{ $currentLocale === 'km' ? 'សូមចូលប្រើប្រាស់ដើម្បីបន្តទៅកាន់ប្រព័ន្ធគ្រប់គ្រងអចលនទ្រព្យ (Pointer CRM)។' : 'Sign in to continue to Pointer Property CRM Portal.' }}</p>
 
                             <!-- Alerts -->
                             @if ($errors->any())

@@ -2,10 +2,10 @@
 
 return [
     // Billing / Invoice
-    'billing' => 'Billing',
+    'billing' => 'Billing & Collections',
     'invoice' => 'Invoice',
-    'invoices' => 'Invoices',
-    'payment_invoice' => 'Payment Invoice',
+    'invoices' => 'Rent & Utility Invoices',
+    'payment_invoice' => 'Rent & Utility Invoices',
     'invoice_number' => 'Invoice Number',
     'invoice_date' => 'Invoice Date',
     'due_date' => 'Due Date',

@@ -3,48 +3,48 @@
 return [
 
     // Welcome Section
-    'welcome_message' => 'Welcome to HMS Dashboard',
-    'welcome_description' => 'Manage your hotel operations efficiently with real-time insights and comprehensive reporting.',
-    'live_hotel_operations' => 'Live Hotel Operations & Performance Overview',
+    'welcome_message' => 'Welcome to Pointer Asia CRM',
+    'welcome_description' => 'Real-time property inventory, tenant occupancy, lead conversion, and lease financial trajectories.',
+    'live_hotel_operations' => 'Real Estate Agency & Property Management Intelligence',
     'good_morning' => 'Good morning',
     'good_afternoon' => 'Good afternoon',
     'good_evening' => 'Good evening',
 
     // Statistics Cards
-    'total_rooms' => 'Total Rooms',
+    'total_rooms' => 'Total Properties / Units',
     'occupancy_rate' => 'Occupancy Rate',
-    'occupied' => 'occupied',
-    'available_rooms' => 'Available Rooms',
-    'occupied_rooms' => 'Occupied Rooms',
-    'today_check_ins' => "Today's Check-ins",
-    'today_check_outs' => "Today's Check-outs",
-    'today_revenue' => "Today's Revenue",
-    'in_house_guests' => 'In-House Guests',
+    'occupied' => 'rented / sold',
+    'available_rooms' => 'Available Listings',
+    'occupied_rooms' => 'Rented / Sold Units',
+    'today_check_ins' => "Today's New Leases & Bookings",
+    'today_check_outs' => "Today's Handover & Move-Outs",
+    'today_revenue' => "Today's Collections",
+    'in_house_guests' => 'Active Tenants & Buyers',
     'cashflow_today' => 'Cashflow collected today',
     'vs_last_month' => 'vs last month',
     'last_6_months' => 'Last 6 Months',
 
     // Monthly Overview
-    'monthly_overview' => 'Monthly Overview',
-    'monthly_check_ins' => 'Monthly Check-ins',
-    'monthly_revenue' => 'Monthly Revenue',
+    'monthly_overview' => 'Monthly Performance Overview',
+    'monthly_check_ins' => 'Monthly Leases & Deals',
+    'monthly_revenue' => 'Monthly Rental & Commission Revenue',
     'last_month' => 'Last Month',
 
     // Charts and Analytics
-    'room_status' => 'Room Status',
-    'revenue_trend' => 'Revenue Trend',
-    'revenue_by_room_type' => 'Revenue by Room Type',
-    'room_inventory' => 'Room Inventory by Type',
+    'room_status' => 'Property & Listing Status',
+    'revenue_trend' => 'Revenue Trajectory (USD)',
+    'revenue_by_room_type' => 'Revenue by Property Category',
+    'room_inventory' => 'Property Inventory by Type',
 
     // Recent Activity
-    'recent_check_ins' => 'Recent Check-ins',
-    'no_recent_checkins' => 'No recent check-ins recorded',
-    'create_walkin' => 'New Walk-in Check-in',
-    'view_all_rooms' => 'View All Rooms',
-    'view_all_checkins' => 'View All Staying Guests',
+    'recent_check_ins' => 'Recent Tenancy Agreements & Bookings',
+    'no_recent_checkins' => 'No recent tenancy agreements or bookings recorded',
+    'create_walkin' => 'New Tenancy / Booking',
+    'view_all_rooms' => 'View All Properties',
+    'view_all_checkins' => 'View Active Leases',
 
     // Quick Actions
-    'quick_actions' => 'Quick Actions',
-    'quick_operations' => 'Quick Operations Hub',
+    'quick_actions' => 'Quick Operations',
+    'quick_operations' => 'Agency Operations Hub',
 
 ];
