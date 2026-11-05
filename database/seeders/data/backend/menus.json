@@ -519,12 +519,12 @@
         "translations": [
           {
             "locale": "en",
-            "name": "Property Types (Condo, Borey, Land)",
+            "name": "Property Types",
             "description": "Categories: Condo, Villa, Shophouse, Land, Office"
           },
           {
             "locale": "km",
-            "name": "ប្រភេទអចលនទ្រព្យ (ខុនដូ, បុរី, ដី)",
+            "name": "ប្រភេទអចលនទ្រព្យ",
             "description": "ប្រភេទ: ខុនដូ វីឡា ផ្ទះអាជីវកម្ម ដីឡូត៍ ការិយាល័យ"
           }
         ],
@@ -614,12 +614,12 @@
         "translations": [
           {
             "locale": "en",
-            "name": "Rental & Sale Benchmark Rates",
+            "name": "Pricing & Rates",
             "description": "Monthly rent, sale prices, and management fee matrix"
           },
           {
             "locale": "km",
-            "name": "តារាងតម្លៃលក់ & ថ្លៃជួល",
+            "name": "តារាងតម្លៃ",
             "description": "តម្លៃជួលប្រចាំខែ តម្លៃលក់ និងថ្លៃសេវាគ្រប់គ្រង"
           }
         ],
@@ -1092,12 +1092,12 @@
         "translations": [
           {
             "locale": "en",
-            "name": "Daily Cash Flow & Collections",
+            "name": "Daily Collections",
             "description": "Daily rent receipts, security deposits, and booking revenue"
           },
           {
             "locale": "km",
-            "name": "របាយការណ៍សាច់ប្រាក់ប្រចាំថ្ងៃ",
+            "name": "ចំណូលប្រចាំថ្ងៃ",
             "description": "ចំណូលថ្លៃជួលប្រចាំថ្ងៃ ប្រាក់កក់ និងចំណូលពីការកក់"
           }
         ],
@@ -1130,12 +1130,12 @@
         "translations": [
           {
             "locale": "en",
-            "name": "Monthly Rental Yield & Revenue",
+            "name": "Monthly Revenue",
             "description": "Monthly gross collections, agent commissions, and occupancy yield"
           },
           {
             "locale": "km",
-            "name": "របាយការណ៍ចំណូលថ្លៃជួលប្រចាំខែ",
+            "name": "ចំណូលប្រចាំខែ",
             "description": "ចំណូលថ្លៃជួលប្រចាំខែ កម្រៃជើងសារ និងអត្រាផលទុនជួល"
           }
         ],
@@ -1168,12 +1168,12 @@
         "translations": [
           {
             "locale": "en",
-            "name": "Client & Tenant Directory Report",
+            "name": "Client Report",
             "description": "Analysis of buyer demographics, tenant history, and nationalities"
           },
           {
             "locale": "km",
-            "name": "របាយការណ៍អតិថិជន & អ្នកជួល",
+            "name": "របាយការណ៍អតិថិជន",
             "description": "ការវិភាគប្រវត្តិអតិថិជន ប្រជាសាស្ត្រ និងសញ្ជាតិអ្នកជួល"
           }
         ],

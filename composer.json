@@ -1,8 +1,8 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "pointer/crm",
+    "name": "vimean/crm",
     "type": "project",
-    "description": "Pointer Asia Real Estate CRM and Property Management System.",
+    "description": "Vimean Property Real Estate CRM and Tenancy Management Platform (Cambodia).",
     "keywords": [
         "laravel",
         "framework"

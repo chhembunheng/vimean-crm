@@ -36,8 +36,8 @@ class RoomPricing extends Model
     public static function getPricingTypes(): array
     {
         return [
-            'night' => __('rooms.per_night'),
-            '3_hours' => __('rooms.per_3_hours'),
+            'night' => __('properties.per_night'),
+            '3_hours' => __('properties.per_3_hours'),
         ];
     }
 

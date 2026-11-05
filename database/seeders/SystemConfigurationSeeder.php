@@ -15,14 +15,14 @@ class SystemConfigurationSeeder extends Seeder
         SystemConfiguration::updateOrCreate(
             ['id' => 1],
             [
-                'hotel_name_en' => 'Vimean Property (Cambodia)',
-                'hotel_name_kh' => 'ក្រុមហ៊ុន វិមាន ប្រផឹធី (ខេមបូឌា)',
+                'hotel_name_en' => 'Vimean CRM',
+                'hotel_name_kh' => 'វិមាន CRM',
                 'location_en' => 'Vimean Tower, Preah Norodom Blvd, Sangkat Tonle Bassac, Khan Chamkarmon, Phnom Penh',
                 'location_kh' => 'អគារ វិមាន ថាវវើ, មហាវិថី ព្រះនរោត្តម, សង្កាត់ទន្លេបាសាក់, ខណ្ឌចំការមន, ភ្នំពេញ',
                 'phone_number' => '+855 23 998 877 / +855 12 778 899',
                 'email' => 'info@vimean.com.kh',
                 'watermark_title' => 'VIMEAN OS',
-                'system_title' => 'Vimean Real Estate CRM & Property Management',
+                'system_title' => 'Vimean CRM',
             ]
         );
     }

@@ -196,7 +196,20 @@ i[data-lucide] svg,
 .navbar {
     background: #193f8f !important; /* Coloro 125-28-38 Luminous Blue */
     border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08) !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06) !important;
+    min-height: 46px !important;
+    padding-top: 3px !important;
+    padding-bottom: 3px !important;
+}
+
+.navbar .navbar-brand {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.navbar .navbar-nav-link {
+    padding-top: 0.25rem !important;
+    padding-bottom: 0.25rem !important;
 }
 
 /* Beltei UMS Sidebar Pattern (Clean White & Silky Smooth) */
@@ -1461,7 +1474,18 @@ table.dataTable {
     transition: color 0.15s ease;
 }
 
-/* Header sort active/hover - Keep uniform background, do NOT show blocky blue background! */
+/* Header sort active/hover */
+.datatables thead th.sorting,
+.dataTables_scrollHead thead th.sorting,
+.datatables thead th.sorting_asc,
+.datatables thead th.sorting_desc,
+.dataTables_scrollHead thead th.sorting_asc,
+.dataTables_scrollHead thead th.sorting_desc {
+    cursor: pointer !important;
+    position: relative;
+    padding-right: 1.65rem !important;
+}
+
 .datatables thead th.sorting:hover,
 .dataTables_scrollHead thead th.sorting:hover,
 .datatables thead th.sorting_asc,
@@ -1469,7 +1493,44 @@ table.dataTable {
 .dataTables_scrollHead thead th.sorting_asc,
 .dataTables_scrollHead thead th.sorting_desc {
     color: #193f8f !important;
-    background-color: #f8fafc !important;
+    background-color: #f1f5f9 !important;
+}
+
+.datatables thead th.sorting::after,
+.dataTables_scrollHead thead th.sorting::after {
+    content: "↕";
+    position: absolute;
+    right: 0.65rem;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.35;
+    font-size: 0.85rem;
+}
+
+.datatables thead th.sorting_asc::after,
+.dataTables_scrollHead thead th.sorting_asc::after {
+    content: "↑";
+    position: absolute;
+    right: 0.65rem;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 1;
+    color: #193f8f;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+.datatables thead th.sorting_desc::after,
+.dataTables_scrollHead thead th.sorting_desc::after {
+    content: "↓";
+    position: absolute;
+    right: 0.65rem;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 1;
+    color: #193f8f;
+    font-weight: bold;
+    font-size: 0.95rem;
 }
 
 /* Table Body Cells */

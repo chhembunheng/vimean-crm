@@ -85,7 +85,7 @@
 
     <div class="row mt-5 pt-3">
         <div class="col-6 text-center">
-            <div>Hotel Receptionist / Duty Manager</div>
+            <div>Property Manager / Leasing Officer</div>
             <div class="text-muted small mt-5">(Signature & Name)</div>
         </div>
         <div class="col-6 text-center">

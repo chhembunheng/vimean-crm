@@ -95,7 +95,7 @@ return [
     // Extra Billing & Payment Keys
     'payments_in_period' => 'Payments in Period',
     'total_transactions' => 'Total Transactions',
-    'guest' => 'Guest',
+    'guest' => 'Client / Tenant',
     'no_payments_found' => 'No Payments Found',
     'no_payments_description' => 'There are no payment records matching your criteria.',
     'invoice_summary' => 'Invoice Summary',
@@ -107,7 +107,7 @@ return [
     'no_invoices_description' => 'There are no invoices available.',
     'delete_invoice_confirmation' => 'Are you sure you want to delete this invoice?',
     'edit_void_invoice' => 'Edit Void Invoice',
-    'search_by_invoice_or_guest' => 'Search by invoice number or guest name...',
+    'search_by_invoice_or_guest' => 'Search by invoice number or client name...',
     'cancelled_at' => 'Cancelled At',
     'no_void_invoices' => 'No void invoices found.',
     'delete_void_invoice' => 'Delete Void Invoice',

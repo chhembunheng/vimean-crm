@@ -1,6 +1,6 @@
 @php
     $systemConfig = \App\Models\Settings\SystemConfiguration::first();
-    $hotelName = $systemConfig ? $systemConfig->localized_hotel_name : config('app.name', 'Hotel Management System');
+    $hotelName = $systemConfig ? $systemConfig->localized_hotel_name : config('app.name', 'Vimean CRM');
     $logoUrl = ($systemConfig && $systemConfig->logo_path && \Illuminate\Support\Facades\Storage::disk('public')->exists($systemConfig->logo_path))
         ? \Illuminate\Support\Facades\Storage::url($systemConfig->logo_path)
         : asset('assets/logo/logo-white.png');
@@ -106,7 +106,7 @@
                 </div>
 
                 <div class="auth-page-footer">
-                    &copy; {{ date('Y') }} {{ $hotelName }} • {{ __('Hotel Management System') }}
+                    &copy; {{ date('Y') }} {{ $hotelName }} • Real Estate & Property Management
                 </div>
             </div>
         </div>

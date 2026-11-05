@@ -18,10 +18,10 @@ class SystemConfigurationController extends Controller
         // If no configuration exists, create a default one
         if (!$configuration) {
             $configuration = SystemConfiguration::create([
-                'hotel_name_en' => 'Hotel Management System',
-                'hotel_name_kh' => 'ប្រព័ន្ធគ្រប់គ្រងសណ្ឋាគារ',
-                'system_title' => 'HMS',
-                'watermark_title' => 'HMS',
+                'hotel_name_en' => 'Vimean CRM',
+                'hotel_name_kh' => 'វិមាន CRM',
+                'system_title' => 'Vimean CRM',
+                'watermark_title' => 'VIMEAN OS',
             ]);
         }
 

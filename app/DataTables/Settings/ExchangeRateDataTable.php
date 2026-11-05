@@ -118,7 +118,7 @@ class ExchangeRateDataTable extends DataTable
             Column::make('to_currency')->title(__('global.to_currency')),
             Column::make('rate')->title(__('global.rate')),
             Column::make('effective_date')->title(__('global.effective_date_range')),
-            Column::make('is_active')->title(__('rooms.active_status')),
+            Column::make('is_active')->title(__('properties.active_status')),
             Column::make('created_at')->title(__('global.created_at')),
             Column::computed('action')
                   ->title(__('global.action'))

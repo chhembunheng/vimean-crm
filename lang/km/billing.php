@@ -95,7 +95,7 @@ return [
     // Extra Billing & Payment Keys
     'payments_in_period' => 'ការទូទាត់ក្នុងកំឡុងពេល',
     'total_transactions' => 'ប្រតិបត្តិការសរុប',
-    'guest' => 'ភ្ញៀវ',
+    'guest' => 'អតិថិជន / អ្នកជួល',
     'no_payments_found' => 'រកមិនឃើញការបង់ប្រាក់ទេ',
     'no_payments_description' => 'មិនមានកំណត់ត្រាការទូទាត់ប្រាក់ដែលត្រូវគ្នានឹងលក្ខខណ្ឌរបស់អ្នកឡើយ។',
     'invoice_summary' => 'សេចក្តីសង្ខេបវិក្កយប័ត្រ',
@@ -107,7 +107,7 @@ return [
     'no_invoices_description' => 'មិនមានវិក្កយប័ត្រដែលអាចប្រើបានទេ។',
     'delete_invoice_confirmation' => 'តើអ្នកប្រាកដជាចង់លុបវិក្កយប័ត្រនេះមែនទេ?',
     'edit_void_invoice' => 'កែប្រែវិក្កយប័ត្រលុបចោល',
-    'search_by_invoice_or_guest' => 'ស្វែងរកតាមលេខវិក្កយប័ត្រ ឬឈ្មោះភ្ញៀវ...',
+    'search_by_invoice_or_guest' => 'ស្វែងរកតាមលេខវិក្កយប័ត្រ ឬឈ្មោះអតិថិជន...',
     'cancelled_at' => 'បានបោះបង់នៅ',
     'no_void_invoices' => 'រកមិនឃើញវិក្កយប័ត្រលុបចោលឡើយ។',
     'delete_void_invoice' => 'លុបវិក្កយប័ត្រដែលបានបោះបង់',

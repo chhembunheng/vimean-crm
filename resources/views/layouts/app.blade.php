@@ -11,7 +11,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-translate-customization" content="..."/>
     <meta name="robots" content="noarchive">
-    <title>{{ $systemConfig ? $systemConfig->system_title : config('app.name') }}</title>
+    <title>@hasSection('title')@yield('title') - @endif{{ $systemConfig ? $systemConfig->system_title : config('app.name') }}</title>
 
     <!-- Favicon -->
     @if($systemConfig && $systemConfig->favicon_path)
@@ -244,7 +244,7 @@
 
     <!-- System Watermark -->
     <div class="system-watermark">
-        <div class="watermark-text">{{ $systemConfig ? $systemConfig->watermark_title : 'HMS CAMBODIA' }}</div>
+        <div class="watermark-text">{{ $systemConfig ? $systemConfig->watermark_title : 'VIMEAN CRM' }}</div>
     </div>
     @if (config('init.loading.enabled') === true)
         <div class="card-overlay d-none" id="body-overlay"><span class="{{ config('init.loading.icon') }}"></span></div>

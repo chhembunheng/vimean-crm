@@ -8,7 +8,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>{{ $systemConfig ? $systemConfig->system_title : config('app.name', 'Hotel Management System') }}</title>
+    <title>{{ $systemConfig ? $systemConfig->system_title : config('app.name', 'Vimean CRM') }}</title>
     @if($systemConfig && $systemConfig->favicon_path)
         <link rel="icon" type="image/x-icon" href="{{ Storage::url($systemConfig->favicon_path) }}">
         <link rel="shortcut icon" type="image/x-icon" href="{{ Storage::url($systemConfig->favicon_path) }}">
@@ -28,7 +28,7 @@
     <link rel="stylesheet" href="{{ asset('assets/fonts/fontawesome/css/all.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/css/main.css?' . time()) }}">
     <link rel="stylesheet" href="{{ asset('assets/css/dark-mode.css?' . time()) }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/hotel-login.css?' . time()) }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/vimean-login.css?' . time()) }}">
     <style>
         /* Local Outfit Font Definitions */
         @font-face {

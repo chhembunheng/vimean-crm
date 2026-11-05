@@ -329,7 +329,7 @@
                                         @else
                                             <i data-lucide="globe" style="width: 14px; height: 14px;" class="text-muted"></i>
                                         @endif
-                                        <span class="fw-medium text-dark text-truncate">{{ $configuration->system_title ?? 'HMS' }} - Hotel Management System</span>
+                                        <span class="fw-medium text-dark text-truncate">{{ $configuration->system_title ?? 'Vimean CRM' }} - Real Estate Portal</span>
                                         <i data-lucide="x" style="width: 11px; height: 11px;" class="text-muted ms-auto"></i>
                                     </div>
                                     <div class="text-muted px-1" style="font-size: 0.72rem;">

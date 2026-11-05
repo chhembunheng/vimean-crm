@@ -13,10 +13,10 @@
             </div>
 
             <div class="col-md-4">
-                <label class="form-label">{{ __('rooms.active_status') }}</label>
+                <label class="form-label">{{ __('properties.active_status') }}</label>
                 <select name="is_active[]" class="form-select form-select-sm multiple-select" multiple>
-                    <option value="1">{{ __('rooms.active') }}</option>
-                    <option value="0">{{ __('rooms.inactive') }}</option>
+                    <option value="1">{{ __('properties.active') }}</option>
+                    <option value="0">{{ __('properties.inactive') }}</option>
                 </select>
             </div>
         </x-datatable-filter>

@@ -1,7 +1,6 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\CheckInController;
 use App\Http\Controllers\ActivityLogController;
 use App\Http\Controllers\GeneralController;
 
@@ -13,7 +12,10 @@ Route::middleware(['auth', 'verified', 'abilities'])->group(function () {
         Route::get('/{activityLog}', [ActivityLogController::class, 'show'])->name('show');
     });
 
-    // General AJAX routes
+    // General AJAX routes for Properties
+    Route::get('/api/properties', [GeneralController::class, 'getRooms'])->name('api.properties');
+    Route::get('/api/property-details', [GeneralController::class, 'getRoomDetails'])->name('api.property-details');
+    // Aliases
     Route::get('/api/rooms', [GeneralController::class, 'getRooms'])->name('api.rooms');
     Route::get('/api/room-details', [GeneralController::class, 'getRoomDetails'])->name('api.room-details');
 
@@ -21,9 +23,10 @@ Route::middleware(['auth', 'verified', 'abilities'])->group(function () {
 
 require __DIR__ . '/auth.php';
 require __DIR__ . '/settings.php';
-require __DIR__ . '/rooms.php';
-require __DIR__ . '/checkins.php';
-require __DIR__ . '/checkout.php';
+require __DIR__ . '/properties.php';
+require __DIR__ . '/clients.php';
+require __DIR__ . '/tenancies.php';
+require __DIR__ . '/leases.php';
 require __DIR__ . '/billing.php';
 require __DIR__ . '/payment.php';
 require __DIR__ . '/services.php';

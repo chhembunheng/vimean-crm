@@ -48,18 +48,22 @@
             $.extend($.fn.dataTable.defaults, {
                 autoWidth: false,
                 lengthMenu: [
-                    [25, 50, 100, 250, 500],
-                    [25, 50, 100, 250, 500]
+                    [10, 25, 50, 100, 250],
+                    [10, 25, 50, 100, 250]
                 ],
                 pageLength: 25,
-                dom: '<"datatable-header"B><"datatable-scroll-wrap"t><"datatable-footer"ip>',
+                dom: '<"datatable-header d-flex justify-content-between align-items-center flex-wrap gap-2"Bl><"datatable-scroll-wrap"t><"datatable-footer d-flex justify-content-between align-items-center flex-wrap"ip>',
                 language: {
                     paginate: {
                         'first': 'First',
                         'last': 'Last',
                         'next': document.dir == "rtl" ? '←' : '→',
                         'previous': document.dir == "rtl" ? '→' : '←',
-                    }
+                    },
+                    lengthMenu: '<span class="text-muted fs-xs me-1">Show</span> _MENU_ <span class="text-muted fs-xs ms-1">entries</span>',
+                    info: '<span class="text-muted fs-xs">Showing _START_ to _END_ of _TOTAL_ records</span>',
+                    infoEmpty: '<span class="text-muted fs-xs">No records available</span>',
+                    zeroRecords: '<span class="text-muted">No matching records found</span>',
                 },
                 buttons: [
                     {

@@ -81,7 +81,7 @@
             <div class="border rounded-2 overflow-hidden bg-white">
                 <div class="py-2 px-3 border-bottom bg-light d-flex align-items-center gap-2">
                     <i data-lucide="log-in" style="width: 16px; height: 16px;" class="text-primary"></i>
-                    <h6 class="mb-0 fw-bold text-dark fs-6">{{ __('checkins.today_check_in') ?? __('Today Check-ins') }}</h6>
+                    <h6 class="mb-0 fw-bold text-dark fs-6">{{ __('tenancies.today_check_in') ?? __('Today Check-ins') }}</h6>
                 </div>
                 <div class="table-responsive">
                     <table class="table table-hover align-middle mb-0">
@@ -120,7 +120,7 @@
             <div class="border rounded-2 overflow-hidden bg-white">
                 <div class="py-2 px-3 border-bottom bg-light d-flex align-items-center gap-2">
                     <i data-lucide="log-out" style="width: 16px; height: 16px;" class="text-success"></i>
-                    <h6 class="mb-0 fw-bold text-dark fs-6">{{ __('checkins.today_check_out') ?? __('Today Check-outs') }}</h6>
+                    <h6 class="mb-0 fw-bold text-dark fs-6">{{ __('tenancies.today_check_out') ?? __('Today Check-outs') }}</h6>
                 </div>
                 <div class="table-responsive">
                     <table class="table table-hover align-middle mb-0">
@@ -186,7 +186,7 @@
                             <td class="text-muted small">{{ $guest->check_out_date ? $guest->check_out_date->format('d-m-Y') : 'N/A' }}</td>
                             <td class="text-end pe-3">
                                 <span class="badge bg-success-subtle text-success border border-success-subtle rounded-pill px-2 py-1">
-                                    {{ __('checkins.checked_in') }}
+                                    {{ __('tenancies.checked_in') }}
                                 </span>
                             </td>
                         </tr>

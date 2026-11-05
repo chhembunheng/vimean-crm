@@ -76,7 +76,7 @@
 
                     <div class="d-flex justify-content-between kpi-subtext">
                         <span><strong>{{ $occupiedRooms }}</strong> / {{ $totalRooms }} {{ __('dashboard.occupied') }}</span>
-                        <span>{{ $totalFloors }} {{ __('rooms.floors') }}</span>
+                        <span>{{ $totalFloors }} {{ __('properties.floors') }}</span>
                     </div>
                 </div>
             </div>

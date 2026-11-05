@@ -105,7 +105,7 @@
                 @forelse($payments as $payment)
                     <tr>
                         <td class="ps-3 fw-semibold">
-                            <a href="{{ route('checkout.invoice.show', $payment->invoice_id) }}" class="text-decoration-none text-primary">
+                            <a href="{{ route('leases.invoice.show', $payment->invoice_id) }}" class="text-decoration-none text-primary">
                                 {{ $payment->invoice->invoice_number }}
                             </a>
                         </td>
@@ -120,7 +120,7 @@
                         <td>{{ $payment->reference_number ?: '-' }}</td>
                         <td class="text-muted small">{{ $payment->processor->name ?? __('global.unknown') }}</td>
                         <td class="text-end pe-3">
-                            <a href="{{ route('checkout.invoice.show', $payment->invoice_id) }}" class="btn btn-sm btn-light border p-1 rounded-2 text-primary" title="{{ __('billing.view_invoice') }}">
+                            <a href="{{ route('leases.invoice.show', $payment->invoice_id) }}" class="btn btn-sm btn-light border p-1 rounded-2 text-primary" title="{{ __('billing.view_invoice') }}">
                                 <i data-lucide="eye" style="width: 14px; height: 14px;"></i>
                             </a>
                         </td>

@@ -70,7 +70,7 @@
                 @forelse($invoices as $invoice)
                     <tr>
                         <td class="ps-3 fw-semibold">
-                            <a href="{{ route('checkout.invoice.show', $invoice->id) }}" class="text-decoration-none text-primary">
+                            <a href="{{ route('leases.invoice.show', $invoice->id) }}" class="text-decoration-none text-primary">
                                 {{ $invoice->invoice_number }}
                             </a>
                         </td>
@@ -98,14 +98,14 @@
                         <td class="text-muted small">{{ $invoice->invoice_date->format('d-m-Y') }}</td>
                         <td class="text-end pe-3">
                             <div class="d-inline-flex align-items-center gap-1">
-                                <a href="{{ route('checkout.invoice.show', $invoice->id) }}" class="btn btn-sm btn-light border p-1 rounded-2 text-primary" title="{{ __('billing.view_invoice') }}">
+                                <a href="{{ route('leases.invoice.show', $invoice->id) }}" class="btn btn-sm btn-light border p-1 rounded-2 text-primary" title="{{ __('billing.view_invoice') }}">
                                     <i data-lucide="eye" style="width: 14px; height: 14px;"></i>
                                 </a>
-                                <a href="{{ route('checkout.invoice.print', $invoice->id) }}" class="btn btn-sm btn-light border p-1 rounded-2 text-secondary" title="{{ __('billing.print_invoice') }}" target="_blank">
+                                <a href="{{ route('leases.invoice.print', $invoice->id) }}" class="btn btn-sm btn-light border p-1 rounded-2 text-secondary" title="{{ __('billing.print_invoice') }}" target="_blank">
                                     <i data-lucide="printer" style="width: 14px; height: 14px;"></i>
                                 </a>
                                 @if($invoice->balance_amount > 0)
-                                    <a href="{{ route('checkout.payment.process', $invoice->id) }}" class="btn btn-sm btn-light border p-1 rounded-2 text-success" title="{{ __('billing.process_payment') }}">
+                                    <a href="{{ route('leases.payment.process', $invoice->id) }}" class="btn btn-sm btn-light border p-1 rounded-2 text-success" title="{{ __('billing.process_payment') }}">
                                         <i data-lucide="credit-card" style="width: 14px; height: 14px;"></i>
                                     </a>
                                 @endif

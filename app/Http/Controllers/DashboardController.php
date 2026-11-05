@@ -115,7 +115,7 @@ class DashboardController extends Controller
         // Create translated labels for room statuses
         $roomStatusLabels = [];
         foreach ($roomStatuses as $status => $count) {
-            $roomStatusLabels[$status] = __('rooms.' . strtolower(str_replace(' ', '_', $status)));
+            $roomStatusLabels[$status] = __('properties.' . strtolower(str_replace(' ', '_', $status)));
         }
 
         // 7-day front desk guest flow (arrivals vs departures)
